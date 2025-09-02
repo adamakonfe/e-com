@@ -1,0 +1,1 @@
+<span class="ml-1 bg-indigo-600 text-white text-xs rounded-full px-2 py-1">{{ $count }}</span>
